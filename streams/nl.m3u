@@ -31,8 +31,6 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/bvn/live.livx/playlist.m3u8
 https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F3856042964fb24f530c4bc
 #EXTINF:-1 tvg-id="CanalPlusActionEurope.nl@Czechia",Canal+ Action Europe Czechia
 http://46.149.191.219:9106/play/a01g
-#EXTINF:-1 tvg-id="CanalPlusActionEurope.nl@Magyar",Canal+ Action Europe Magyar
-http://193.33.39.108:9016/play/a02n
 #EXTINF:-1 tvg-id="CanalPlusActionEurope.nl@Slovakia",Canal+ Action Europe Slovakia (720p)
 http://151.80.18.177:86/Canal+_Family_HD/index.m3u8
 #EXTINF:-1 tvg-id="DanceTelevision.nl@SD",Dance Television (1080p)
@@ -432,3 +430,7 @@ https://video.uitzending.tv:19360/zo34/zo34.m3u8
 https://wl.tvrain.tv/transcode/ngrp:ses_all/playlist.m3u8
 #EXTINF:-1 tvg-id="DocuBox.nl@Russia",DocuBox Russia
 http://194.213.121.1:4321/udp/228.0.0.226:1234
+#EXTINF:-1 tvg-id="FightBox.nl@Rossiya",FightBox Rossiya
+http://194.213.121.1:4321/udp/228.0.0.229:1234
+#EXTINF:-1 tvg-id="ParamountNetwork.nl@SD",Paramount Network
+http://195.184.91.188:8080/play/14/index.m3u8
